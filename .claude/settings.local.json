@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Recurse \"c:\\\\Users\\\\heewon\\\\my-community\\\\app\\\\community\\\\write\",\"c:\\\\Users\\\\heewon\\\\my-community\\\\app\\\\write\" | Where-Object { !$_.PSIsContainer } | Select-Object FullName | Format-Table -HideTableHeaders)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\heewon\\\\my-community\\\\app\\\\community\\\\write\\\\\" -Recurse | Select-Object -Property FullName | Sort-Object FullName | ForEach-Object { $_.FullName })",
+      "PowerShell(Get-ChildItem -Path \"c:\\\\Users\\\\heewon\\\\my-community\\\\app\" -Recurse | Where-Object { $_.PSIsContainer } | Select-Object -ExpandProperty FullName)"
+    ]
+  }
+}
